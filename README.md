@@ -4,7 +4,7 @@ Aplikasi web untuk pelajar: catat tugas sekolah, atur to-do harian per pelajaran
 belajar fokus dengan timer Pomodoro, dan lihat progres belajar.
 Dibuat dari desain Figma **"UI/UX DESIGN"** (5 layar).
 
-🔗 **Coba langsung:** https://khairuladi223-ctrl.github.io/study-focus-tracker/
+🔗 **Coba langsung:** https://nathaniastudent-commits.github.io/study-focus-tracker/
 
 ## Layar
 
